@@ -18,9 +18,9 @@ tombol.addEventListener('click', function() {
         // Jika password kurang dari 8 karakter
         alert("Eror: Password terlalu pendek! Minimal harus 8 karakter.");
     } else {
-        // Jika semua syarat terpenuhi (Sukses)
-        alert("Selamat Datang di FutureBank!\nEmail Anda: " + dataEmail + "\nStatus: Login Sukses!");
-    }
+    // Jika semua syarat terpenuhi (Sukses)
+    alert("Login Sukses!\nSelamat Datang di Hati Sofia, Papa!");
+}
 });
 
 // 1. Kenalkan tombol dark mode ke JavaScript
