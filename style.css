@@ -1,0 +1,87 @@
+CSS
+/* 1. Mengubah dekorasi dasar seluruh halaman */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Warna abu-abu sangat muda khas aplikasi premium */
+    color: #333333; /* Warna teks abu-abu gelap agar nyaman dibaca */
+    margin: 50px auto;
+    max-width: 400px; /* Membatasi lebar halaman agar rapi di tengah */
+    padding: 30px;
+    background: #ffffff; /* Kotak form berwarna putih bersih */
+    border-radius: 12px; /* Membuat sudut kotak menjadi melengkung/modern */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Memberikan efek bayangan halus */
+}
+
+/* 2. Merapikan Judul (Heading) */
+h1 {
+    color: #0d6efd; /* Warna biru korporat/perbankan digital */
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+/* 3. Desain Kotak Input (Email & Password) */
+h3 {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888888;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    box-sizing: border-box; /* Memastikan ukuran input pas dengan kotak pembatas */
+    font-size: 14px;
+}
+
+/* Efek interaktif: ketika kotak input diklik oleh user */
+input:focus {
+    border-color: #0d6efd;
+    outline: none; /* Menghilangkan garis kuning default browser */
+}
+
+/* 4. Desain Tombol Aksi (Button) */
+button {
+    width: 100%;
+    background-color: #0d6efd;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer; /* Mengubah kursor mouse menjadi ikon tangan saat diarahkan ke tombol */
+    transition: background 0.3s ease; /* Membuat perubahan warna menjadi halus */
+}
+
+/* Efek interaktif: ketika tombol diarahkan mouse (Hover) */
+button:hover {
+    background-color: #0056b3; /* Warna biru menjadi lebih gelap saat disentuh */
+}
+
+/* Kelas khusus yang akan diaktifkan oleh JavaScript */
+body.mode-gelap {
+    background-color: #1a1a1a; /* Mengubah latar belakang luar jadi hitam */
+    background: #2d2d2d;       /* Mengubah kotak form jadi abu-abu gelap */
+    color: #ffffff;            /* Mengubah semua teks menjadi putih */
+}
+
+/* Mengubah warna teks panduan input saat mode gelap aktif */
+body.mode-gelap h3 {
+    color: #aaaaaa;
+}
+
+.wrapper-tombol {
+    display: flex;
+    justify-content: flex-end; /* Ini perintah sakti untuk mendorong konten ke ujung kanan */
+}
